@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style1.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <h2 class="logo">MyPortfolio</h2>
+       
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button id="themeBtn"></button>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home">
+        
+        <div class="home-content">
+            <h3>Hello, I'm</h3>
+            <h1>Jeshwanth Jerupothula</h1>
+            <h2>Student | Future Data Analyst</h2>
+
+            <p>
+                I am an engineering student passionate about
+                technology, programming and data analytics.
+                I enjoy learning new technologies and building projects.
+            </p>
+
+            <a href="#contact" class="btn">Contact Me</a>
+        </div>
+
+        
+    </section>
+
+    <!-- About Section -->
+    <section id="about">
+        <h1>About Me</h1>
+        <p>
+            I am a BTech student interested in Data Analytics
+            and Web Development. I have knowledge of Python,
+            HTML, CSS, JavaScript and SQL. My goal is to develop
+            technical skills and build real-world projects.
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills">
+        <h1>My Skills</h1>
+
+        <div class="container">
+            <div class="card">HTML</div>
+            <div class="card">CSS</div>
+            <div class="card">JavaScript</div>
+            <div class="card">Python</div>
+            <div class="card">SQL</div>
+            <div class="card">Data Analytics</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects">
+        <h1>My Projects</h1>
+
+        <div class="container">
+
+            <div class="project-card">
+                <h2>Password Generator</h2>
+                <p>A Python application that generates secure passwords.</p>
+            </div>
+
+            <div class="project-card">
+                <h2>Student Performance Analysis</h2>
+                <p>An EDA project to analyze student academic performance using graphs.</p>
+            </div>
+
+            <div class="project-card">
+                <h2>BMI Calculator</h2>
+                <p>A web application to calculate BMI using HTML, CSS and JavaScript.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education">
+        <h1>Education</h1>
+        <div class="project-card">
+            <h2>Bachelor of Technology (BTech)</h2>
+            <p>Vaagdevi College of Engineering</p>
+            <p>Engineering Student</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact">
+        <h1>Contact Me</h1>
+
+        <form id="contactForm">
+            <input type="text" id="name" placeholder="Your Name" required>
+            <input type="email" id="email" placeholder="Your Email" required>
+            <textarea id="message" placeholder="Your Message" required></textarea>
+
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <p id="response"></p>
+    </section>
+
+    <footer>
+        <p>© 2026 Jeshwanth | My Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
